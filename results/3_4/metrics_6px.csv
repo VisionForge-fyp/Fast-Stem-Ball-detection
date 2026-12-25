@@ -1,0 +1,4 @@
+video,weights_version,start_frame,end_frame,frames,TP,TN,FP1,FP2,FN,accuracy,precision,recall,f1,mean_tp_err_px,median_tp_err_px,tol_px,vid_width,vid_height,labelled_frames_without_pred,produced_by
+3_4,finetune (weights/wasb_pickleball.pth.zip),0,1785,1786,1416,302,30,3,35,96.19,97.72,97.59,97.66,0.62,0.47,6.0,,,0,infer_video.py --weights ../weights/wasb_pickleball.pth.zip --mode full
+3_4,FAST_STEM full frame,0,1785,1786,1313,130,108,175,60,80.8,82.27,95.63,88.45,2.45,2.32,6.0,,,0,infer_video.py --compare (full)
+3_4,FAST_STEM crop,0,1785,1786,1316,156,84,149,81,82.42,84.96,94.2,89.34,2.47,2.33,6.0,,,0,infer_video.py --compare (crop)

@@ -1,0 +1,51 @@
+{
+  "video": "vidoes/3_4.mp4",
+  "frames": 1786,
+  "first_frame": 0,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "weights": "weights/wasb_fast_stem.pth.zip",
+  "architecture": "FAST_STEM",
+  "center_offset": [
+    0.0,
+    0.0
+  ],
+  "settings": {
+    "crop": [
+      192,
+      128
+    ],
+    "margin": 24,
+    "full_every": 15,
+    "static_px": 2.0,
+    "edge_mask": 0,
+    "score_threshold": 0.5
+  },
+  "device": "cpu",
+  "dtype": "float32",
+  "wall_seconds": 411.4,
+  "crop_model_ms_per_frame": 66.687,
+  "crop_ball_frames": 1549,
+  "full_model_ms_per_frame": 150.573,
+  "full_ball_frames": 1596,
+  "groups": {
+    "crop": 435,
+    "full": 119,
+    "fallback": 42
+  },
+  "why_full_frame": {
+    "no ball tracked": 52,
+    "1 point tracked": 12,
+    "predictions do not fit crop": 2,
+    "tracked blob is not moving": 44,
+    "periodic check": 9
+  },
+  "speedup_model": 2.26,
+  "agree_visibility_pct": 96.7,
+  "agree_position_pct": 98.57,
+  "agree_tau_px": 6.0,
+  "median_diff_px": 0.006,
+  "mode": "crop"
+}

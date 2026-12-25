@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="990" height="451.56" viewBox="0 0 990 451.56">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6e7781"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="190.0" y="22.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#1f2328" text-anchor="middle">Stage 4 · B0</text>
+<path d="M134.0,50 V44 H246.0 V50" fill="none" stroke="#1f2328" stroke-width="1.2"/>
+<text x="330.0" y="22.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#1f2328" text-anchor="middle">Upsample</text>
+<text x="330.0" y="36.0" font-family="'JetBrains Mono', 'SF Mono', Consolas, 'Courier New', monospace" font-size="9.5" font-weight="400" fill="#59636e" text-anchor="middle">4,128 p</text>
+<path d="M274.0,50 V44 H386.0 V50" fill="none" stroke="#1f2328" stroke-width="1.2"/>
+<text x="470.0" y="22.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#1f2328" text-anchor="middle">Head</text>
+<text x="470.0" y="36.0" font-family="'JetBrains Mono', 'SF Mono', Consolas, 'Courier New', monospace" font-size="9.5" font-weight="400" fill="#59636e" text-anchor="middle">51 p</text>
+<path d="M414.0,50 V44 H526.0 V50" fill="none" stroke="#1f2328" stroke-width="1.2"/>
+<text x="610.0" y="22.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#1f2328" text-anchor="middle">Sigmoid</text>
+<path d="M554.0,50 V44 H666.0 V50" fill="none" stroke="#1f2328" stroke-width="1.2"/>
+<rect x="8.0" y="66.0" width="974.0" height="231.6" rx="4" fill="#ebf5f3" stroke="none" stroke-width="1"/>
+<text x="26.0" y="186.6" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#1f7a6d" text-anchor="start">B0</text>
+<polygon points="167.5,144.6 204.5,107.6 212.5,107.6 175.5,144.6" fill="#a3d2c9" stroke="#1f7a6d" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="175.5,144.6 212.5,107.6 212.5,195.6 175.5,232.6" fill="#7fbcb2" stroke="#1f7a6d" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="167.5,144.6 175.5,144.6 175.5,232.6 167.5,232.6" fill="#c4e3dd" stroke="#1f7a6d" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="171.5" y="249.6" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1f2328" text-anchor="middle">16 ch</text>
+<text x="171.5" y="263.6" font-family="'JetBrains Mono', 'SF Mono', Consolas, 'Courier New', monospace" font-size="9.5" font-weight="400" fill="#59636e" text-anchor="middle">144×256</text>
+<text x="171.5" y="275.6" font-family="'JetBrains Mono', 'SF Mono', Consolas, 'Courier New', monospace" font-size="9.5" font-weight="400" fill="#59636e" text-anchor="middle">fused B0</text>
+<polygon points="301.2,129.6 350.8,80.0 358.8,80.0 309.2,129.6" fill="#a3d2c9" stroke="#1f7a6d" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="309.2,129.6 358.8,80.0 358.8,198.0 309.2,247.6" fill="#7fbcb2" stroke="#1f7a6d" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="301.2,129.6 309.2,129.6 309.2,247.6 301.2,247.6" fill="#c4e3dd" stroke="#1f7a6d" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="305.2" y="264.6" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1f2328" text-anchor="middle">16 ch</text>
+<text x="305.2" y="278.6" font-family="'JetBrains Mono', 'SF Mono', Consolas, 'Courier New', monospace" font-size="9.5" font-weight="400" fill="#59636e" text-anchor="middle">288×512</text>
+<polygon points="441.7,129.6 491.3,80.0 498.3,80.0 448.7,129.6" fill="#eeb0b0" stroke="#b3363b" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="448.7,129.6 498.3,80.0 498.3,198.0 448.7,247.6" fill="#e38f8f" stroke="#b3363b" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="441.7,129.6 448.7,129.6 448.7,247.6 441.7,247.6" fill="#f6cfcf" stroke="#b3363b" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="445.2" y="264.6" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1f2328" text-anchor="middle">3 ch</text>
+<text x="445.2" y="278.6" font-family="'JetBrains Mono', 'SF Mono', Consolas, 'Courier New', monospace" font-size="9.5" font-weight="400" fill="#59636e" text-anchor="middle">logits</text>
+<polygon points="581.7,129.6 631.3,80.0 638.3,80.0 588.7,129.6" fill="#eeb0b0" stroke="#b3363b" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="588.7,129.6 638.3,80.0 638.3,198.0 588.7,247.6" fill="#e38f8f" stroke="#b3363b" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="581.7,129.6 588.7,129.6 588.7,247.6 581.7,247.6" fill="#f6cfcf" stroke="#b3363b" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="585.2" y="264.6" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1f2328" text-anchor="middle">3 heatmaps</text>
+<text x="585.2" y="278.6" font-family="'JetBrains Mono', 'SF Mono', Consolas, 'Courier New', monospace" font-size="9.5" font-weight="400" fill="#59636e" text-anchor="middle">one per input frame</text>
+<text x="585.2" y="290.6" font-family="'JetBrains Mono', 'SF Mono', Consolas, 'Courier New', monospace" font-size="9.5" font-weight="400" fill="#59636e" text-anchor="middle">288×512</text>
+<path d="M217.5,188.6 H295.2" fill="none" stroke="#6e7781" stroke-width="1.3" marker-end="url(#ah)"/>
+<text x="256.4" y="181.6" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1f2328" text-anchor="middle">16 kernels</text>
+<text x="256.4" y="203.6" font-family="'JetBrains Mono', 'SF Mono', Consolas, 'Courier New', monospace" font-size="9.5" font-weight="400" fill="#59636e" text-anchor="middle">4×4×16 · s2 ↑</text>
+<path d="M363.8,188.6 H435.7" fill="none" stroke="#6e7781" stroke-width="1.3" marker-end="url(#ah)"/>
+<text x="399.8" y="181.6" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1f2328" text-anchor="middle">3 kernels</text>
+<text x="399.8" y="203.6" font-family="'JetBrains Mono', 'SF Mono', Consolas, 'Courier New', monospace" font-size="9.5" font-weight="400" fill="#59636e" text-anchor="middle">1×1×16 +b</text>
+<path d="M503.3,188.6 H575.7" fill="none" stroke="#6e7781" stroke-width="1.3" marker-end="url(#ah)"/>
+<text x="539.5" y="181.6" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1f2328" text-anchor="middle">σ</text>
+<text x="539.5" y="203.6" font-family="'JetBrains Mono', 'SF Mono', Consolas, 'Courier New', monospace" font-size="9.5" font-weight="400" fill="#59636e" text-anchor="middle">0…1</text>
+<text x="700.0" y="214.6" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#59636e" text-anchor="start">Transposed conv + BN + ReLU doubles the</text>
+<text x="700.0" y="230.6" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#59636e" text-anchor="start">resolution: 144×256 → 288×512.</text>
+<text x="700.0" y="246.6" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#59636e" text-anchor="start">Decoding is the same as original WASB.</text>
+<text x="190.0" y="337.6" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#1f2328" text-anchor="start">Decoding each heatmap (crop or full frame)</text>
+<rect x="30.0" y="355.6" width="150.0" height="76.0" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.2"/>
+<text x="105.0" y="382.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#1f2328" text-anchor="middle">Peak &gt; 0.5?</text>
+<text x="105.0" y="397.4" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="400" fill="#59636e" text-anchor="middle">else: no ball</text>
+<text x="105.0" y="412.8" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="400" fill="#59636e" text-anchor="middle">in this heatmap</text>
+<rect x="204.0" y="355.6" width="150.0" height="76.0" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.2"/>
+<text x="279.0" y="389.7" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#1f2328" text-anchor="middle">Binarise</text>
+<text x="279.0" y="405.1" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="400" fill="#59636e" text-anchor="middle">heat &gt; 0.5</text>
+<path d="M182.0,393.6 L200.0,393.6" fill="none" stroke="#6e7781" stroke-width="1.3" marker-end="url(#ah)"/>
+<rect x="378.0" y="355.6" width="150.0" height="76.0" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.2"/>
+<text x="453.0" y="382.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#1f2328" text-anchor="middle">Connected</text>
+<text x="453.0" y="397.4" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="400" fill="#59636e" text-anchor="middle">components</text>
+<text x="453.0" y="412.8" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="400" fill="#59636e" text-anchor="middle">one blob each</text>
+<path d="M356.0,393.6 L374.0,393.6" fill="none" stroke="#6e7781" stroke-width="1.3" marker-end="url(#ah)"/>
+<rect x="552.0" y="355.6" width="150.0" height="76.0" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.2"/>
+<text x="627.0" y="382.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#1f2328" text-anchor="middle">Blob centre</text>
+<text x="627.0" y="397.4" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="400" fill="#59636e" text-anchor="middle">heat-weighted mean</text>
+<text x="627.0" y="412.8" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="400" fill="#59636e" text-anchor="middle">score = Σ heat</text>
+<path d="M530.0,393.6 L548.0,393.6" fill="none" stroke="#6e7781" stroke-width="1.3" marker-end="url(#ah)"/>
+<rect x="726.0" y="355.6" width="150.0" height="76.0" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.2"/>
+<text x="801.0" y="382.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#1f2328" text-anchor="middle">Inverse affine</text>
+<text x="801.0" y="397.4" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="400" fill="#59636e" text-anchor="middle">heatmap → original</text>
+<text x="801.0" y="412.8" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="400" fill="#59636e" text-anchor="middle">frame pixels</text>
+<path d="M704.0,393.6 L722.0,393.6" fill="none" stroke="#6e7781" stroke-width="1.3" marker-end="url(#ah)"/>
+<path d="M643.3,188.6 H968.0 V311.6 H105.0 V351.6" fill="none" stroke="#6e7781" stroke-width="1.3" marker-end="url(#ah)"/>
+</svg>

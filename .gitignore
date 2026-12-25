@@ -1,0 +1,15 @@
+# Same rules as the main project's .gitignore, for this folder.
+
+# Source videos and extracted frames: large, user-supplied, regenerable
+vidoes/*
+!vidoes/.gitkeep
+frames/
+
+# Labels made with Steps 2 and 3
+csv/
+fixed_csv/
+
+# Inference output: regenerable (results/ keeps the example run)
+predictions/
+
+__pycache__/
