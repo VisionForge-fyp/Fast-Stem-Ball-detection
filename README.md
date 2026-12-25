@@ -30,7 +30,7 @@ Steps 1 to 3 and 6 to 7 use the same scripts as the main project. Steps 4 and 5 
 
 ## Training notebook
 
-[Step4-Model_Training/wasb_fast_stem_train.ipynb](Step4-Model_Training/wasb_fast_stem_train.ipynb) runs on Kaggle with a GPU. It is the main project's training notebook with a `FAST_STEM` switch, exact target centres and hard-example mining added. See the [Step 4 README](Step4-Model_Training/README.md).
+[Step4-Model_Training/wasb_fast_stem_train.ipynb](Step4-Model_Training/wasb_fast_stem_train.ipynb) runs on Kaggle with a GPU. It is the main project's training notebook with a `FAST_STEM` switch, exact target centres and hard-example mining added. See the [Step 4 README](Step4-Model_Training/README.md). You can open the training notebook directly on Kaggle: [fast-stem-wsab](https://www.kaggle.com/code/kevithmannage/fast-stem-wsab).
 
 ## Model architecture
 
@@ -252,7 +252,7 @@ See the README in each folder for details.
 | `Step1-Frames/` | Extract frames from videos |
 | `Step2-Labelling/` | Label ball positions |
 | `Step3-FixLabels/` | Convert labels to original-frame pixel coordinates |
-| `Step4-Model_Training/` | FAST_STEM training notebook |
+| `Step4-Model_Training/` | FAST_STEM training notebook ([on Kaggle](https://www.kaggle.com/code/kevithmannage/fast-stem-wsab)) |
 | `Step5-Predict/` | Batch predictions, optionally comparing modes or weights; Kaggle crop-prediction notebook |
 | `Step6-Performance/` | Precision, recall, F1 and accuracy against labels |
 | `Step7-Trajectory/` | Ball trajectory video |
@@ -276,5 +276,3 @@ See the README in each folder for details.
 ## Credits
 
 This project builds on [WASB-SBDT](https://github.com/nttcom/WASB-SBDT) and uses its pre-trained tennis model weights as the starting point for pickleball fine-tuning. Steps 5 to 7 follow [TrackNet-Pickleball](https://github.com/AndrewDettor/TrackNet-Pickleball).
-#   F a s t - S t e m - B a l l - d e t e c t i o n  
- 

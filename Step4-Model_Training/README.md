@@ -1,6 +1,6 @@
 # Step 4 - Model Training (FAST_STEM)
 
-[wasb_fast_stem_train.ipynb](wasb_fast_stem_train.ipynb) fine-tunes WASB's HRNet on the labels from Step 3. With `FAST_STEM = True` (the default in this notebook) it trains the faster architecture; with `False`, the original one. Run it on Kaggle with a GPU.
+[wasb_fast_stem_train.ipynb](wasb_fast_stem_train.ipynb) fine-tunes WASB's HRNet on the labels from Step 3. With `FAST_STEM = True` (the default in this notebook) it trains the faster architecture; with `False`, the original one. Run it on Kaggle with a GPU. It is also available on Kaggle: [fast-stem-wsab](https://www.kaggle.com/code/kevithmannage/fast-stem-wsab).
 
 | `FAST_STEM` | Architecture | Compute per model call |
 | --- | --- | --- |
