@@ -10,11 +10,11 @@ This folder is a complete copy of the project's workflow for the FAST_STEM model
 | Fine-tuned pickleball | `../weights/wasb_pickleball.pth.zip` | WASB tennis |
 | **FAST_STEM pickleball** | `weights/wasb_fast_stem.pth.zip` | fine-tuned pickleball, then trained again with the FAST_STEM architecture |
 
-All commands below are run from this folder:
+<!-- All commands below are run from this folder:
 
 ```bash
 cd FastStem
-```
+``` -->
 
 ## Project workflow
 
@@ -199,8 +199,8 @@ All runs use `3_4.mp4` (1,786 frames, 1920×1080) and its labels `fixed_csv/3_4_
 | Fine-tuned (original architecture) | 1444 | 302 | 2 | 3 | 35 | 99.65 | 97.63 | **98.63** |
 | FAST_STEM, full frame | 1355 | 130 | 66 | 175 | 60 | 84.90 | 95.76 | 90.00 |
 | FAST_STEM, crop | 1358 | 156 | 42 | 149 | 81 | 87.67 | 94.37 | 90.90 |
-| FAST_STEM, full frame, `--edge-mask 2` | 1365 | 189 | 44 | 116 | 72 | 89.51 | 94.99 | 92.17 |
-| FAST_STEM, crop, `--edge-mask 2` | 1353 | 202 | 40 | 103 | 88 | 90.44 | 93.89 | 92.13 |
+<!-- | FAST_STEM, full frame, `--edge-mask 2` | 1365 | 189 | 44 | 116 | 72 | 89.51 | 94.99 | 92.17 |
+| FAST_STEM, crop, `--edge-mask 2` | 1353 | 202 | 40 | 103 | 88 | 90.44 | 93.89 | 92.13 | -->
 
 Model time on the same video, on a 2-thread CPU:
 
